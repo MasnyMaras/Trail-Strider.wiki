@@ -51,4 +51,4 @@ Requires `osmium`, GDAL (`ogr2ogr`), Java with BRouter 1.7.10 and the `geopandas
 
 ## Use in the app
 
-In route preferences, the **"Trasa na dziko"** (off-trail route) switch selects the `trail-strider-offtrail` profile instead of `trail-strider-normal` ([Routing](EN-Routing)). The `off-trail` tags let the profiles treat these passages differently from ordinary paths.
+In the sidebar, the **"Trasa na dziko"** (off-trail route) switch selects the `trail-strider-offtrail` profile instead of `trail-strider-normal` ([Routing](EN-Routing)). The `off-trail` tags let the profiles treat these passages differently from ordinary paths.
