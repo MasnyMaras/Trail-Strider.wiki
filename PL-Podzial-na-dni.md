@@ -2,7 +2,8 @@
 
 > 🇬🇧 [English version](EN-Day-split)
 
-Użytkownik podaje w preferencjach liczbę dni, poziom, rodzaje noclegów i czy idzie na dziko. Aplikacja dzieli trasę tak, żeby każdy dzień kończył się przy noclegu, a dni były możliwie równe.
+Po wyznaczeniu trasy i dostosowaniu opcji trybu automatycznego oraz trasy na dziko
+użytkownik podaje w preferencjach liczbę dni, poziom, rodzaje noclegów. Aplikacja dzieli trasę tak, żeby każdy dzień kończył się przy noclegu, a dni były możliwie równe.
 
 ## Noclegi do wyboru
 
