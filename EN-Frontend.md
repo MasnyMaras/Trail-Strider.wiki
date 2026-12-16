@@ -9,8 +9,9 @@ React + TypeScript (Vite), [`frontend/`](https://github.com/MasnyMaras/Trail-Str
 1. Pick a region.
 2. Find a place in the search box or click on the map: start, stops, finish.
 3. Calculate the route (manual or automatic order).
-4. In preferences set days, level, lodgings and "Trasa na dziko" (off-trail).
-5. Save GPX: the whole route or selected days.
+4. Optionally, turn on “Trasa na dziko” to go off-trail.
+5. In preferences set days, difficulty level and lodgings.
+6. Save GPX: the whole route or selected days.
 
 ## Key files (`src/`)
 
