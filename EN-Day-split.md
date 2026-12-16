@@ -2,7 +2,7 @@
 
 > 🇵🇱 [Wersja polska](PL-Podzial-na-dni)
 
-In preferences the user sets the number of days, level, lodging types and whether to go off-trail. The app splits the route so that every day ends at a lodging and the days are as even as possible.
+After planning the route and adjusting the automatic mode and off-trail route options, the user sets the number of days, difficulty level and lodging types in the preferences. The app splits the route so that every day ends at a lodging and the days are as even as possible.
 
 ## Lodging options
 
