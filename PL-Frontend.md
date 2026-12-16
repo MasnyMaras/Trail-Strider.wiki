@@ -9,7 +9,7 @@ React + TypeScript (Vite), folder [`frontend/`](https://github.com/MasnyMaras/Tr
 1. Wybierz region.
 2. Znajdź miejsce w wyszukiwarce albo klikaj na mapie: start, punkty pośrednie, meta.
 3. Wyznacz trasę (kolejność ręczna albo automatyczna).
-4. Opcjonalnie włącz „Trasę na dziko”, by iść poza wyznaczonymi szlakami.
+4. Opcjonalnie włącz „Trasa na dziko”, by iść poza wyznaczonymi szlakami.
 5. W preferencjach ustaw dni, poziom, noclegi.
 6. Zapisz GPX: całość albo wybrane dni.
 
