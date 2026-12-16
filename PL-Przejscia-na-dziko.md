@@ -51,4 +51,4 @@ Wymaga `osmium`, GDAL (`ogr2ogr`), Javy z BRouterem 1.7.10 oraz bibliotek `geopa
 
 ## Użycie w aplikacji
 
-W preferencjach trasy przełącznik **„Trasa na dziko”** wybiera profil `trail-strider-offtrail` zamiast `trail-strider-normal` ([Routing](PL-Routing)). Dzięki tagom `off-trail` profile mogą traktować te przejścia inaczej niż zwykłe ścieżki.
+W panelu bocznym przełącznik **„Trasa na dziko”** wybiera profil `trail-strider-offtrail` zamiast `trail-strider-normal` ([Routing](PL-Routing)). Dzięki tagom `off-trail` profile mogą traktować te przejścia inaczej niż zwykłe ścieżki.
